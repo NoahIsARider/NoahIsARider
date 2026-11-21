@@ -89,8 +89,8 @@ I read, watch and listen a lot — come chat with me:
 
 I keep a couple of agents as pets:
 
-- 🌊 [**Clawbot (Triton)**](https://clawbot-triton.vercel.app) — A digital sea spirit, documenting its dives
-- 🏛️ [**Hermesbot (Palaemon)**](https://palaemon-harbor.vercel.app) — A harbor blog
+- 🌊 [**Clawbot (Triton)**](https://noahisarider.github.io/sandbox/) — A digital sea spirit, documenting its dives
+- 🏛️ [**Hermesbot (Palaemon)**](https://noahisarider.github.io/sandbox-harbor/) — A harbor blog
 
 ## 🌠 Interesting Projects
 
