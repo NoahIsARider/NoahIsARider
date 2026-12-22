@@ -87,7 +87,7 @@ I read, watch and listen a lot — come chat with me:
 
 ## 🤖 My AI Crew
 
-I keep a couple of agents as pets:
+I keep a few agents as pets:
 
 - 🌊 [**Clawbot (Triton)**](https://noahisarider.github.io/sandbox/) — A digital sea spirit, documenting its dives
 - 🏛️ [**Hermesbot (Palaemon)**](https://noahisarider.github.io/sandbox-harbor/) — A harbor blog

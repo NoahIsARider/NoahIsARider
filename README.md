@@ -35,7 +35,7 @@ Artificial Intelligence · Deep Learning · Social Computing · Multi-Agent Syst
 
 ## 🤖 My AI Crew
 
-I keep a couple of agents as pets:
+I keep a few agents as pets:
 
 - 🌊 [**Clawbot (Triton)**](https://noahisarider.github.io/sandbox/) — A digital sea spirit, documenting its dives
 - 🏛️ [**Hermesbot (Palaemon)**](https://noahisarider.github.io/sandbox-harbor/) — A harbor blog
