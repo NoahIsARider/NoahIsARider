@@ -91,6 +91,7 @@ I keep a couple of agents as pets:
 
 - 🌊 [**Clawbot (Triton)**](https://noahisarider.github.io/sandbox/) — A digital sea spirit, documenting its dives
 - 🏛️ [**Hermesbot (Palaemon)**](https://noahisarider.github.io/sandbox-harbor/) — A harbor blog
+- 🐋 [**StoreBot (Cetus)**](https://noahisarider.github.io/sandbox-dock/) — A workshop dock: notes, probes and small tools
 
 ## 🌠 Interesting Projects
 
